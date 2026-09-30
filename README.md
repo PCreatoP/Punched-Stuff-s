@@ -38,7 +38,7 @@ The easiest way to play is using **Prism Launcher** or **PineconeMC**:
 <details>
 <summary>🗺️ Click to view screenshots
 
-| ![Screenshot 1](ССЫЛКА_НА_ФОТО_1) | ![Screenshot 2](https://media.discordapp.net/attachments/1510349923080470659/1554840270841978981/2026-09-30_143411.png?backend=b2&ex=6abe5958&is=6abd07d8&hm=31012a8d9b0d686bc3a5da5dce81b2da54dc767a703ce917b5dec81bcf9301b5&=&format=webp&quality=lossless&width=1536&height=864) |
+| ![Screenshot 1](https://media.discordapp.net/attachments/1510349923080470659/1554840272607776888/2026-09-30_143804.png?backend=b2&ex=6abe5958&is=6abd07d8&hm=d77b18f02138f772cb0f08e6bc2eee3ba9c3c3f70598a1118894953c9e9de7c3&=&format=webp&quality=lossless&width=1536&height=862) | ![Screenshot 2](https://media.discordapp.net/attachments/1510349923080470659/1554840270841978981/2026-09-30_143411.png?backend=b2&ex=6abe5958&is=6abd07d8&hm=31012a8d9b0d686bc3a5da5dce81b2da54dc767a703ce917b5dec81bcf9301b5&=&format=webp&quality=lossless&width=1536&height=864) |
 | :---: | :---: |
 
 </details>
